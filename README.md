@@ -64,3 +64,13 @@ npm run dev
 npx jest                 # unitarios
 npx playwright test      # end-to-end
 ```
+
+<!-- BEGIN cc:que-se-valora -->
+¡Hola! Ya casi tienes tu proyecto de "Apuestas" listo, ¿verdad? Sé que a veces da un poco de nervios pensar en la corrección, así que quiero contarte un poco en qué nos fijamos cuando lo revisamos. Así puedes estar más tranquilo y saber qué aspectos son los que más valoramos.
+
+## 📋 Qué se valora
+
+Cuando revisemos tu proyecto, **lo que más pesa** es que todo funcione como se pide en el enunciado y que cumpla con todos los requisitos que se especifican. También le damos un **peso importante** a cómo está escrito tu código, que sea claro, organizado y que la estructura general de tu solución tenga sentido. La forma en que explicas tus decisiones y la documentación que incluyes tienen un **peso menor**, pero nos ayuda mucho a entender tu trabajo. Y, por supuesto, el vídeo demo es también de **peso importante**, ya que nos permite ver tu proyecto en acción y cómo lo presentas.
+
+Recuerda que el detalle del enunciado es lo que manda, y la evaluación no penaliza por cosas que el enunciado no te ha pedido. ¡Mucho ánimo con la entrega!
+<!-- END cc:que-se-valora -->
