@@ -1,0 +1,44 @@
+{
+  "name": "1.3.180-apuestas",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "seed": "tsx scripts/seed.ts",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "jose": "^6.2.18",
+    "mongodb": "^7.9.1",
+    "next": "16.4.6",
+    "nodemailer": "^7.0.9",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@tailwindcss/turbopack": "^4",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.20.5",
+    "@types/nodemailer": "^7.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "jest": "^30.5.2",
+    "jest-environment-node": "^30.5.2",
+    "mingo": "^7.2.7",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

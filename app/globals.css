@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* El Bote, estilo «fintech sobria»: blanco, mucho aire, una sola familia
+   (Inter) con cifras tabulares, botones en tinta casi negra. El color se
+   reserva para los datos: cada opción del boleto tiene el suyo (1 azul,
+   X gris pizarra, 2 ámbar) y se repite igual en barras, leyendas y cuotas.
+   Verde y rojo solo para dinero que entra o un pago que falla. */
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --color-inst: #0f1115; /* botones y enlaces: tinta */
+  --color-inst-text: #ffffff;
+  --color-hoja: #f6f7f9; /* superficies */
+  --color-tinta: #0f1115;
+  --color-muted: #667085;
+  --color-line: #e6e8ec;
+  --color-ok: #127a45;
+  --color-alerta: #9a5b00;
+  --color-error: #b42318;
+  --color-pick1: #2f5fd0;
+  --color-pickx: #8a94a6;
+  --color-pick2: #d97a1e;
+}
+
+body {
+  font-feature-settings: "cv11", "ss01";
+}
+
+/* Títulos: sin mayúsculas forzadas; peso y tracking de interfaz. */
+.titulo {
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Las cifras grandes (saldo, bote): un poco más apretadas. */
+.cifra {
+  font-weight: 600;
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.etiqueta {
+  font-size: 0.8125rem;
+  color: var(--color-muted);
+}
+
+@layer base {
+  :where(a, button, input, textarea, select, summary):focus-visible {
+    outline: 2px solid var(--color-pick1);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
