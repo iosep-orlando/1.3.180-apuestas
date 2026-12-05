@@ -26,7 +26,8 @@ y no hay dinero real. El enunciado original está en
 
 ## Demo
 
-Pendiente de publicar (ver [Despliegue](#despliegue)).
+**https://el-bote-apuestas.onrender.com** (Render gratis: si estuvo un rato sin
+visitas, la primera carga tarda cerca de un minuto en despertar).
 
 | Para entrar como | Email |
 |------------------|-------|
